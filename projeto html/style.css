@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(37, 36, 36);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(255, 0, 0);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+
+a {
+    color: rgb(255, 255, 255);
+      text-shadow:
+       -1px -1px 0 rgb(0, 0, 0),
+        1px -1px 0 rgb(0, 0, 0),
+       -1px  1px 0 rgb(0, 0, 0),
+        1px  1px 0 rgb(0, 0, 0);
+}
+
+P {
+    font-size:medium ;
+}
+
+li {
+   font-size: medium;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow:
+       -1px -1px 0 rgb(0, 0, 0),SS
+        1px -1px 0 rgb(0, 0, 0),
+       -1px  1px 0 rgb(0, 0, 0),
+        1px  1px 0 rgb(0, 0, 0);
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgb(58, 52, 52);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: black;
+    background-color: rgb(255, 0, 0);
+    border: 2px solid black; 
+    padding: 30px 0; 
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box; 
+    margin: 0; 
+    font-weight: bold;
+}
+
+h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #000000;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  border-left: 5px solid #000000;
+  padding-left: 1rem;
+}
+
+img.imagem {
+    
+    width: 100%;
+    max-width: 400px;
+    margin: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+img.image2 {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+img.imagem:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: rgb(211, 52, 52);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    text-shadow:
+       -1px -2px 0 rgb(0, 0, 0),
+        1px -2px 0 rgb(0, 0, 0),
+       -1px  2px 0 rgb(0, 0, 0),
+        1px  2px 0 rgb(0, 0, 0);
+}
+
